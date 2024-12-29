@@ -9,7 +9,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   namespace: bitroid-dev
-  name: fastapi-webhook
+  name: fastapi-webhook-receiver
   annotations: {}
 spec:
   selector:

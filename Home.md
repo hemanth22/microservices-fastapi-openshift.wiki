@@ -14,12 +14,12 @@ metadata:
 spec:
   selector:
     matchLabels:
-      app: fastapi-webhook
+      app: fastapi-webhook-receiver
   replicas: 2
   template:
     metadata:
       labels:
-        app: fastapi-webhook
+        app: fastapi-webhook-receiver
     spec:
       containers:
         - name: container

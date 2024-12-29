@@ -60,7 +60,7 @@ spec:
 Routes
 ======
 
-```
+```yaml
 kind: Route
 apiVersion: route.openshift.io/v1
 metadata:
